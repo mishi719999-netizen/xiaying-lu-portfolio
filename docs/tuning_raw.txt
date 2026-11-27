@@ -1,0 +1,73 @@
+调参
+#1
+params = {
+    'objective': 'regression',
+    'metric': 'rmse',
+    'boosting_type': 'gbdt',
+    'num_leaves': 63,
+    'learning_rate': 0.02,
+    'feature_fraction': 0.8,
+    'bagging_fraction': 0.7,
+    'bagging_freq': 5,
+    'verbose': -1,
+    'seed': 42,
+    'max_depth': 8,
+    'min_data_in_leaf': 100,
+    'lambda_l1': 0.1,
+    'lambda_l2': 0.2,
+}
+
+#2
+params = {
+    'objective': 'regression',
+    'metric': 'rmse',
+    'boosting_type': 'gbdt',
+    'num_leaves': 31,          # 降低复杂度
+    'learning_rate': 0.01,     # 降低学习率
+    'max_depth': 6,
+    'min_data_in_leaf': 200,   # 增加叶子最小样本
+    'lambda_l1': 0.5,
+    'lambda_l2': 0.5,
+    'feature_fraction': 0.7,
+    'bagging_fraction': 0.7,
+    'bagging_freq': 5,
+    'verbosity': -1,
+    'seed': 42
+}
+# num_boost_round 设为 800，早停 50 轮
+
+#3
+params = {
+    'objective': 'regression',
+    'metric': 'rmse',
+    'boosting_type': 'gbdt',
+    'num_leaves': 15,
+    'learning_rate': 0.02,
+    'max_depth': 4,
+    'min_data_in_leaf': 500,
+    'lambda_l1': 1.0,
+    'lambda_l2': 1.0,
+    'feature_fraction': 0.6,
+    'bagging_fraction': 0.6,
+    'bagging_freq': 5,
+    'verbosity': -1,
+    'seed': 42
+}
+
+#4
+params = {
+    'objective': 'regression',
+    'metric': 'rmse',
+    'boosting_type': 'gbdt',
+    'num_leaves': 15,
+    'learning_rate': 0.02,
+    'max_depth': 4,
+    'min_data_in_leaf': 500,
+    'lambda_l1': 1.0,
+    'lambda_l2': 1.0,
+    'feature_fraction': 0.6,
+    'bagging_fraction': 0.6,
+    'bagging_freq': 5,
+    'verbosity': -1,
+    'seed': 42
+}
